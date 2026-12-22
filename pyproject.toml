@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "MaleCNS hop-1 signed weights onto P1/pC1: is HD-on / cVA-off still necessary and sufficient for 3≈1?"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Martial Systems LLC" }]
 dependencies = ["numpy>=1.26"]
 

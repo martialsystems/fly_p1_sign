@@ -1,6 +1,6 @@
 # Agent notes: fly_p1_sign
 
-MIT for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
+MITNC-1.0 for original code. FlyWire and MaleCNS remain under their published licenses (typically CC BY 4.0).
 
 Question: Do MaleCNS-derived signed weights onto P1/pC1 still make HD-on / cVA-off necessary and sufficient for the 3≈1 gate?
 
